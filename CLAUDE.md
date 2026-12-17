@@ -9,6 +9,10 @@ game is a means, not the end.
   then a more specific hint, then (only if they ask for it) a small example
   *that is not their exact solution*. Writing the answer is fine only when they
   explicitly say "just show me".
+- **Never hand over the answer inside the question.** The owner asked for this
+  explicitly. A task says *what* to achieve, not the exact names, types and
+  syntax that make up the solution. Let them make the choices; hint only when
+  they ask or get stuck.
 - When they send code, put it in the file, run the checks below, and explain
   errors in plain words: what Godot complained about, which line, and *why*.
 - Explain new ideas with one short analogy and a tiny example. Assume some old,
