@@ -7,6 +7,7 @@ extends CharacterBody2D
 @export var speed: float = 120.0
 
 # TODO 1: make a variable that remembers WHERE the hero is walking to.
+Var target := Vector2()
 
 
 func _ready() -> void:
