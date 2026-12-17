@@ -43,7 +43,7 @@ var spawn_point: Vector2 = Vector2(100, 50)   # an example, not your answer
 ```
 
 👉 **Your task:** under TODO 1, make a variable for where the hero is heading.
-Name it something clear, like `target`. You can skip the starting value,
+Pick a clear name. You can skip the starting value,
 because Step 2 sets it.
 
 ## Step 2: Don't run off at the start (TODO 2)
